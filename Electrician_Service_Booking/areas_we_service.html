@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Emergency_Electrician Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!--7.1 ================= TOP BAR ================= -->
+    <div class="container-fluid top-bar py-2">
+        <div class="d-flex justify-content-between align-items-center">
+
+            <!-- LOGO LEFT -->
+            <a href="home.html" class="d-flex align-items-center gap-2 text-decoration-none">
+                <img src="Images/Logo-1.png" alt="Electric Dreams Logo" class="top-logo" width="102px" height="67px">
+            </a>
+
+            <!-- BUTTONS RIGHT -->
+            <div class="d-flex gap-3">
+                <button class="btn top-btn call-btn">Call (+91) 1234567890</button>
+                <button class="btn top-btn book-btn">Book Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!--7.2 ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-orange">
+        <div class="container-fluid">
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <!-- SEARCH BAR -->
+                <form class="search-box me-lg-4 my-3 my-lg-0">
+                    <div class="search-wrapper">
+                        <span class="search-icon">🔍</span>
+                        <input type="search" class="form-control rounded-pill" placeholder="Search electricians">
+                    </div>
+                </form>
+
+                <!-- NAV LINKS -->
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="home.html">Home</a>
+                    </li>
+
+                    <!-- SERVICES MEGA MENU -->
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="commercial_services.html" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container-fluid">
+                                <div class="row">
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title"><a href="commercial_services.html">Commercial Services</a></div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Commercial Lighting Installation</a></li>
+                                            <li><a href="#">Commercial Electrician</a></li>
+                                            <li><a href="#">Commercial Lighting</a></li>
+                                            <li><a href="#">Commercial Switchboard</a></li>
+                                            <li><a href="#">Electrical Testing & Tagging</a></li>
+                                            <li><a href="#">Electrical Maintenance</a></li>
+                                            <li><a href="#">Electrical Safety Inspection</a></li>
+                                            <li><a href="#">Emergency & Outdoor Security Lighting</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title"><a href="residential_services.html">Residential services</a></div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Air Conditioner Installation</a></li>
+                                            <li><a href="#">Appliance Installation</a></li>
+                                            <li><a href="#">CCTV & Alarm Installation</a></li>
+                                            <li><a href="#">Digital Antenna & TV Installation</a></li>
+                                            <li><a href="#">Electrical Safety Inspection</a></li>
+                                            <li><a href="#">Energy Assessment & Management</a></li>
+                                            <li><a href="#">Smart Home Installation</a></li>
+                                            <li><a href="#">Lighting, Fans and PowerPoints</a></li>
+                                            <li><a href="#">Smoke Alarm Installation</a></li>
+                                            <li><a href="#">Switchboard Health Check</a></li>
+
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title">Why Choose Us?</div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Trusted since 2015, we provide high <br>
+                                                    -quality workmanship,competitive <br>
+                                                    pricing, and outstanding customer <br>
+                                                    service.</a></li>
+
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="emergency_electrician.html">Emergency electrician</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#">Areas we service</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="account.html">Account</a>
+                    </li>
+
+                    <!-- CART -->
+                    <li class="nav-item position-relative">
+                        <a class="nav-link text-white" href="checkout.html">
+                            Cart
+                            <span
+                                class="position-absolute top-0 start-40 translate-middle badge rounded-pill bg-danger">
+                                1
+                            </span>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--7.3 AREAS WE SERVICE-->
+    <section class="areas-we-service py-5">
+      <div class="container">
+
+        <!-- Heading -->
+        <div class="text-center mb-4">
+            <h3 class="fw-bold" style="color:#CD3A00">Areas we services</h3>
+            <p class="text-muted">
+                Below are some areas we provide electrical services to. But, don’t worry if your area is not listed, we likely service your area too!
+            </p>
+        </div>
+
+        <!-- Areas Grid -->
+        <div class="row g-3">
+
+            <!-- Column 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="service-box">Ariyalur</div>
+                <div class="service-box mt-2">Coimbatore</div>
+                <div class="service-box mt-2">Dindigul</div>
+                <div class="service-box mt-2">Kancheepuram</div>
+                <div class="service-box mt-2">Krishnagiri</div>
+                <div class="service-box mt-2">Nagapattinam</div>
+                <div class="service-box mt-2">Perambalur</div>
+                <div class="service-box mt-2">Ranipet</div>
+                <div class="service-box mt-2">Tenkasi</div>
+                <div class="service-box mt-2">Thoothukudi</div>
+                <div class="service-box mt-2">Tirupathur</div>
+                <div class="service-box mt-2">Tiruvannamalai</div>
+                <div class="service-box mt-2">Villupuram</div>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="service-box">Chengalpattu</div>
+                <div class="service-box mt-2">Cuddalore</div>
+                <div class="service-box mt-2">Erode</div>
+                <div class="service-box mt-2">Kanniyakumari</div>
+                <div class="service-box mt-2">Madurai</div>
+                <div class="service-box mt-2">Namakkal</div>
+                <div class="service-box mt-2">Pudukkottai</div>
+                <div class="service-box mt-2">Salem</div>
+                <div class="service-box mt-2">Thanjavur</div>
+                <div class="service-box mt-2">Tiruchirappalli</div>
+                <div class="service-box mt-2">Tiruppur</div>
+                <div class="service-box mt-2">Tiruvarur</div>
+                <div class="service-box mt-2">Virudhunagar</div>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="service-box">Chennai</div>
+                <div class="service-box mt-2">Dharmapuri</div>
+                <div class="service-box mt-2">Kallakurichi</div>
+                <div class="service-box mt-2">Karur</div>
+                <div class="service-box mt-2">Mayiladuthurai</div>
+                <div class="service-box mt-2">Nilgiris</div>
+                <div class="service-box mt-2">Ramanathapuram</div>
+                <div class="service-box mt-2">Sivaganga</div>
+                <div class="service-box mt-2">Theni</div>
+                <div class="service-box mt-2">Tirunelveli</div>
+                <div class="service-box mt-2">Tiruvallur</div>
+                <div class="service-box mt-2">Vellore</div>
+            </div>
+
+        </div>
+    </div>
+    </section>
+
+    <!--7.4 NEWSLETTER-->
+    <section class="newsletter-section mb-5">
+        <div class="container text-center">
+            <div class="cta-section mt-5">
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <div class="cta-text">
+                            Get in Touch with Electric Dreams<br>
+                            Electrical Today
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-md-end text-center mt-3 mt-md-0">
+                        <button class="cta-btn">
+                            Call(+91)1234567890
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--7.5 Footer-->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Logo & Description -->
+                <div class="col-lg-4 col-md-6">
+                    <img src="Images/Logo.png" alt="Electric Dreams" class="mb-3">
+                    <p>
+                        Voltaic Electrical provides expert residential, <br>
+                        commercial, and emergency electrical <br>
+                        services across Perth.
+                    </p>
+
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-google"></i></a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Lighting</a></li>
+                        <li class="mb-2"><a href="#">Private Power Poles</a></li>
+                        <li class="mb-2"><a href="#">Smoke Alarms</a></li>
+                        <li class="mb-2"><a href="#">EV Chargers</a></li>
+                        <li class="mb-2"><a href="#">Air Conditioning</a></li>
+                        <li class="mb-2"><a href="#">Thermographic Imaging</a></li>
+                        <li class="mb-2"><a href="#">View All</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div class="col-lg-2 col-md-6">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">About</a></li>
+                        <li class="mb-2"><a href="#">Service Areas</a></li>
+                        <li class="mb-2"><a href="#">Contact</a></li>
+                        <li class="mb-2"><a href="#">Reviews</a></li>
+                        <li class="mb-2"><a href="#">Resources</a></li>
+                        <li class="mb-2"><a href="#">Sitemap</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get in Touch -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Get in Touch</h5>
+                    <p><i class="bi bi-geo-alt me-2 mb-2"></i>Location, Chennai</p>
+                    <p><i class="bi bi-telephone me-2 mb-2"></i>(+91) 1234567890</p>
+                    <p><i class="bi bi-envelope me-2 mb-2"></i>support@electricdreams.com</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

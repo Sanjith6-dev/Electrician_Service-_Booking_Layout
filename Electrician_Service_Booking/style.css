@@ -1,0 +1,1125 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Inika:wght@400;700&family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Italiana&family=Itim&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sansita:ital,wght@0,400;0,700;0,800;0,900;1,400;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: "Lato";
+}
+
+/* 1.1 ================= TOP BAR ================= */
+.top-bar {
+    background: #fff;
+}
+
+.top-btn {
+    border-radius: 25px;
+    padding: 6px 18px;
+    font-weight: 500;
+}
+
+.call-btn {
+    background-color: #F65616;
+    color: #fff;
+}
+
+.call-btn:hover {
+    background-color: #F65616;
+    color: #fff;
+}
+
+.book-btn {
+    border: 2px solid #F65616;
+    color: #F65616;
+    background: #fff;
+    margin-right: 25px;
+}
+
+.book-btn:hover {
+    border: 2px solid #F65616;
+    color: #F65616;
+    background: #fff;
+}
+
+.top-logo {
+    height: 45px;
+}
+
+@media (max-width: 576px) {
+    .top-logo {
+        height: 34px;
+    }
+}
+
+/* 1.2 ================= NAVBAR ================= */
+.navbar-orange {
+    background-color: #E25C26;
+    padding: 20px 0;
+}
+
+/* ================= SEARCH BAR ================= */
+.search-box {
+    max-width: 400px;
+    /* increased width */
+    width: 100%;
+}
+
+.search-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 14px;
+    transform: translateY(-50%);
+    color: #888;
+    font-size: 16px;
+}
+
+.search-wrapper input {
+    padding-left: 50px;
+}
+
+.nav-link {
+    margin-right: 30px;
+}
+
+/* ================= MEGA MENU ================= */
+.mega-dropdown {
+    position: static;
+}
+
+.mega-menu {
+    width: 100%;
+    left: 0;
+    right: 0;
+    border: none;
+    border-radius: 0;
+    background-color: #E25C26;
+    padding: 30px 40px;
+}
+
+.mega-menu a {
+    color: #fff;
+    text-decoration: none;
+    display: block;
+    padding: 4px 0;
+}
+
+.mega-title {
+    margin-bottom: 10px;
+    color: #fff;
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 22px;
+}
+
+@media (max-width: 991px) {
+    .mega-menu {
+        padding: 20px;
+    }
+}
+
+/* 1.3 HERO SECTION */
+.hero-section {
+    padding: 80px 15px;
+}
+
+.hero-wrapper {
+    position: relative;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+/* Shape Image */
+.hero-shape {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Team Image */
+.hero-team {
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%, -55%);
+    width: 70%;
+    height: 640px;
+    z-index: 2;
+}
+
+/* Bottom Overlay */
+.hero-overlay {
+    position: relative;
+    margin-top: -100px;
+    background: rgba(0, 0, 0, 0.85);
+    color: #fff;
+    padding: 25px 30px;
+    border-radius: 6px;
+    z-index: 3;
+}
+
+.hero-overlay h6 {
+    color: #E25C26;
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 24px;
+    margin-bottom: 35px;
+
+}
+
+.hero-overlay p {
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 20px;
+    text-align: center;
+
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-team {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-top: -550px;
+        width: 70%;
+        height: 400px;
+        z-index: 2;
+    }
+
+    .hero-overlay {
+        margin-top: -100px;
+    }
+
+    .hero-overlay h6 {
+        font-size: 16px;
+        margin-bottom: 35px;
+
+    }
+
+    .hero-overlay p {
+        font-family: Lato;
+        font-weight: 800;
+        font-style: ExtraBold;
+        font-size: 14px;
+        text-align: center;
+
+    }
+}
+
+/* Responsive */
+@media (max-width: 425px) {
+    .hero-team {
+        position: static;
+        transform: none;
+        width: 100%;
+        margin-top: -550px;
+        width: 70%;
+        height: 100px;
+        z-index: 2;
+    }
+
+    .hero-overlay {
+        margin-top: -100px;
+    }
+
+    .hero-overlay h6 {
+        font-size: 16px;
+        margin-bottom: 35px;
+
+    }
+
+    .hero-overlay p {
+        font-family: Lato;
+        font-weight: 800;
+        font-style: ExtraBold;
+        font-size: 14px;
+        text-align: center;
+
+    }
+}
+
+/* 1.4 SERVICE SECTION */
+/* Section */
+.services-section {
+    padding: 60px 0;
+}
+
+.service-heading {
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+/* Slider wrapper */
+.services-slider {
+    overflow: hidden;
+    position: relative;
+}
+
+/* Moving track */
+.services-track {
+    display: flex;
+    gap: 24px;
+    animation: slide 30s linear infinite;
+}
+
+/* Pause on hover */
+.services-slider:hover .services-track {
+    animation-play-state: paused;
+}
+
+/* Card */
+.service-card {
+    background: #0056B3;
+    border-radius: 25px;
+    color: #fff;
+    min-width: 450px;
+    max-width: 550px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    padding: 20px 10px 0 10px;
+}
+
+.service-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.service-card .card-body {
+    padding: 20px;
+}
+
+.service-card h5 {
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 20px;
+    line-height: 25px;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+}
+
+.service-card p {
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 0%;
+}
+
+/* Button */
+.view-btn1 {
+    background: #f15a24;
+    color: #fff;
+    padding: 10px 30px;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.view-btn1:hover {
+    background: #e04f1d;
+    color: #fff;
+}
+
+/* Animation */
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .service-card {
+        min-width: 300px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .service-card {
+        min-width: 90%;
+    }
+}
+
+/* 1.5 WHY CHOOSE US */
+.why-choose-us {
+    background-color: #0d5db8;
+    color: #fff;
+}
+
+.stat-card {
+    background: #fff;
+    color: #000;
+    padding: 20px;
+    height: 100%;
+    text-align: center;
+}
+
+.stat-card h2 {
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.stat-card p {
+    font-size: 0.95rem;
+    margin-bottom: 0;
+}
+
+.image-grid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 1.6 PROCESS SECTION */
+.process-section {
+    padding: 30px 0;
+}
+
+.process-title {
+    text-align: center;
+    margin-bottom: 50px;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+}
+
+.process-card {
+    border: 4px solid #E25C26;
+    padding: 35px 25px;
+    height: 100%;
+    border-radius: 5px;
+}
+
+.step-number {
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 36px;
+    text-align: center;
+}
+
+.step-title {
+    margin-bottom: 15px;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    line-height: 23px;
+    letter-spacing: 2%;
+}
+
+.step-text {
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 23px;
+    letter-spacing: 2%;
+}
+
+/* 1.7 TESTIMONIALS */
+.testimonial-section {
+    background: #0056B3;
+    padding: 80px 0;
+}
+
+.testimonial-title {
+    color: #fff;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.testimonial-subtitle {
+    color: #dbe9ff;
+    margin-bottom: 60px;
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.testimonial-card {
+    border-radius: 20px;
+    padding: 25px;
+    height: 100%;
+}
+
+.stars {
+    color: #FFEA00;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.testimonial-text {
+    color: #000;
+    margin-bottom: 25px;
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 15px;
+    line-height: 22px;
+    letter-spacing: 0%;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.user-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #e9ecef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.user-name {
+    font-weight: 600;
+    margin: 0;
+}
+
+.user-service {
+    font-size: 14px;
+    color: #555;
+    margin: 0;
+}
+
+/* 1.8 Brands */
+.brand-title {
+    color: #CD3A00;
+    margin-bottom: 40px;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.brand-logos img {
+    max-height: 100px;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(0%);
+}
+
+/* 1.9 NEWSLETTERS */
+.cta-section {
+    background: #CD3A00;
+    border-radius: 20px;
+    padding: 50px 30px;
+    margin-top: 60px;
+}
+
+.cta-text {
+    color: #fff;
+    font-family: Lato;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+
+.cta-btn {
+    background: #fff;
+    color: #000;
+    border-radius: 25px;
+    padding: 12px 30px;
+    font-weight: 600;
+    border: none;
+    white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+    .cta-text {
+        font-size: 22px;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+}
+
+/* 1.10 FAQ SECTION */
+.faq-section {
+    padding: 80px 15px;
+}
+
+.faq-title {
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 24px;
+    line-height: 25px;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+.faq-subtitle {
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 0%;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.accordion-item {
+    background-color: #f3f3f3;
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.accordion-button {
+    background-color: transparent;
+    font-weight: 600;
+    box-shadow: none;
+    padding: 20px 24px;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: transparent;
+    color: #000;
+    box-shadow: none;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+.accordion-body {
+    padding: 0 24px 20px;
+    color: #555;
+}
+
+/* 1.11 FOOTER */
+.footer {
+    background-color: #e65c25;
+    color: #fff;
+}
+
+.footer a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer h5 {
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.social-icons a {
+    font-size: 20px;
+    margin-right: 15px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 6px;
+}
+
+.footer p {
+    margin-bottom: 0.8rem;
+}
+
+/* 2.3 SERVICES SECTION */
+.services-section {
+    background-color: #0056B3CC;
+    color: #ffffff;
+    padding: 60px 0;
+}
+
+.services-section h1 {
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 20px;
+}
+
+.services-section p {
+    max-width: 520px;
+    margin: 0 auto;
+    font-family: Lato;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 20px;
+    line-height: 25px;
+    letter-spacing: 1%;
+    text-align: center;
+}
+
+.service-img {
+    width: 260px;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+    .service-img {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .services-section {
+        text-align: center;
+    }
+
+    .service-img {
+        width: 200px;
+        height: 200px;
+        margin-top: 30px;
+    }
+}
+
+/* 2.4 SERVICE CARDS */
+.service-card1 {
+    border-radius: 25px;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, .08);
+    height: 100%;
+    background: #0056B3;
+}
+
+.service-card1:hover {
+    background: #2F93FF;
+}
+
+/* IMAGE */
+.service-card1 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* BLUE FOOTER */
+.service-footer {
+    padding: 16px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 110px;
+}
+
+
+/* TEXT LEFT */
+.service-text {
+    max-width: 80%;
+}
+
+.service-footer h6 {
+    color: #fff;
+    margin-bottom: 6px;
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 20px;
+    line-height: 24px;
+    letter-spacing: 0%;
+
+}
+
+.service-footer p {
+    color: #e6ecff;
+    font-family: Lato;
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 15px;
+    line-height: 24px;
+    letter-spacing: 0%;
+
+}
+
+/* ARROW RIGHT */
+.arrow {
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    font-size: 18px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+/* 4.3 EMERGENCY SECTION */
+.emergency-section {
+    background-image: url("Images/emergency-1.jpg");
+    /* your image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 80vh;
+    /* full screen */
+    width: 100%;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .emergency-section {
+        height: 60vh;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    .emergency-section {
+        height: 50vh;
+    }
+}
+
+/* 4.5 OUR ELECTRICIAN */
+.why-title {
+    font-family: Lato;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 40px;
+}
+
+.why-card {
+    border: 2px solid #CD3A00;
+    border-radius: 25px;
+    padding: 45px 25px;
+    text-align: center;
+    height: 100%;
+}
+
+.why-card i {
+    font-size: 42px;
+    color: #000;
+    margin-bottom: 24px;
+    display: block;
+}
+
+.why-card p {
+    font-family: Lato;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+}
+
+/* Custom 5-column layout for large screens */
+@media (min-width: 992px) {
+    .col-lg-2-4 {
+        flex: 0 0 auto;
+        width: 20%;
+    }
+}
+
+/* 4.6 SERVICE SECTION */
+.service-section3 {
+    background-color: #2f73b9;
+    color: #fff;
+}
+
+.service-section3 h2 {
+    font-weight: 700;
+}
+
+.service-section3 p {
+    line-height: 1.7;
+    font-size: 16px;
+}
+
+.btn-call3 {
+    background-color: #f36b21;
+    color: #fff;
+    border-radius: 50px;
+    padding: 12px 35px;
+}
+
+.btn-call3:hover {
+    background-color: #d85d1c;
+    color: #fff;
+}
+
+.img-cover3 {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .service-section3 {
+        text-align: center;
+    }
+}
+
+/* 4.8 EMERGENCY ELECTRICIAN */
+.emergency-sections {
+    background-color: #0056B3CC;
+    color: #fff;
+    border-radius: 4px;
+}
+
+.emergency-sections h2 {
+    font-family: Lato;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 2%;
+}
+
+.emergency-sections ul {
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 4%;
+}
+
+.emergency-sections li {
+    margin-bottom: 1.2rem;
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    line-height: 25px;
+    letter-spacing: 4%;
+}
+
+/* 5.3 ABOUT SECTION */
+.section-title4 {
+    color: #e65100;
+    font-family: Lato;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.about-text4 {
+    font-family: Lato;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.who-title4 {
+    font-family: Lato;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 2%;
+}
+
+.license-list4 li {
+    margin-bottom: 6px;
+}
+
+.about-img4 {
+    border-radius: 6px;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+/* 6.3 ABOUT SECTION */
+.contact-hero6 {
+    background-color: #0056B3CC;
+    min-height: 220px;
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.contact-hero6 h1 {
+    font-family: Lato;
+    font-weight: 900;
+    font-style: Black;
+    font-size: 32px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+.contact-hero6 p {
+    font-family: Lato;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+    .contact-hero6 h1 {
+        font-size: 2rem;
+    }
+
+    .contact-hero6 p {
+        font-size: 1rem;
+    }
+}
+
+/* 7.3 AREAS WE SERVICE */
+.service-box {
+    background: #D9D9D980;
+    padding: 12px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.service-box:hover {
+    background: #CD3A00;
+    color: #fff
+}
+
+/* 8.3 LIGHTING INSTALLATION */
+.top-bars {
+    background: #d9653a;
+    color: #fff;
+    padding: 40px;
+    font-size: 28px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.service-card8 {
+    border: 2px solid #222;
+    border-radius: 25px;
+    padding: 20px;
+    height: 100%;
+}
+
+.rating8 {
+    color: #1e88e5;
+    font-weight: 600;
+}
+
+.price8 {
+    font-weight: 600;
+}
+
+.time8 {
+    color: #1e88e5;
+    font-weight: 500;
+}
+
+.add-btn8 {
+    background: #f36c21;
+    color: #fff;
+    border: none;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.view-details8 {
+    color: #f36c21;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.service-img8 {
+    max-width: 70px;
+}
+
+/* 9.3 LIGHTING BOOKING*/
+.service-card9 {
+    border: 1px solid #ddd;
+    border-radius: 30px;
+    padding: 20px;
+}
+
+.btn-orange {
+    background: #e55f24;
+    color: #fff;
+    border-radius: 50px;
+    padding: 12px 30px;
+    border: none;
+}
+
+.btn-orange:hover {
+    background: #d24f18;
+}
+
+.process-box {
+    background: #3478bd;
+    color: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+}
+
+.step-circle {
+    width: 32px;
+    height: 32px;
+    background: #8bb6e6;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 12px;
+    flex-shrink: 0;
+}

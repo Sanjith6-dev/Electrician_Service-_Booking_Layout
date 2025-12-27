@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Emergency_Electrician Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        .testimonial-card {
+            border: 2px solid #000;
+            border-radius: 24px;
+            padding: 24px;
+            height: 100%;
+        }
+
+        .stars i {
+            color: #FFD700;
+            font-size: 20px;
+        }
+
+        .avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            background: #e9ecef;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+        }
+
+        .testimonial-text {
+            font-size: 15px;
+            line-height: 1.6;
+            margin: 15px 0;
+        }
+
+        h2 {
+            font-weight: 700;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!--9.1 ================= TOP BAR ================= -->
+    <div class="container-fluid top-bar py-2">
+        <div class="d-flex justify-content-between align-items-center">
+
+            <!-- LOGO LEFT -->
+            <a href="home.html" class="d-flex align-items-center gap-2 text-decoration-none">
+                <img src="Images/Logo-1.png" alt="Electric Dreams Logo" class="top-logo" width="102px" height="67px">
+            </a>
+
+            <!-- BUTTONS RIGHT -->
+            <div class="d-flex gap-3">
+                <button class="btn top-btn call-btn">Call (+91) 1234567890</button>
+                <button class="btn top-btn book-btn">Book Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!--9.2 ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-orange">
+        <div class="container-fluid">
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <!-- SEARCH BAR -->
+                <form class="search-box me-lg-4 my-3 my-lg-0">
+                    <div class="search-wrapper">
+                        <span class="search-icon">🔍</span>
+                        <input type="search" class="form-control rounded-pill" placeholder="Search electricians">
+                    </div>
+                </form>
+
+                <!-- NAV LINKS -->
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="home.html">Home</a>
+                    </li>
+
+                    <!-- SERVICES MEGA MENU -->
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="commercial_services.html" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container-fluid">
+                                <div class="row">
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title"><a href="commercial_services.html">Commercial Services</a></div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Commercial Lighting Installation</a></li>
+                                            <li><a href="#">Commercial Electrician</a></li>
+                                            <li><a href="#">Commercial Lighting</a></li>
+                                            <li><a href="#">Commercial Switchboard</a></li>
+                                            <li><a href="#">Electrical Testing & Tagging</a></li>
+                                            <li><a href="#">Electrical Maintenance</a></li>
+                                            <li><a href="#">Electrical Safety Inspection</a></li>
+                                            <li><a href="#">Emergency & Outdoor Security Lighting</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title"><a href="residential_services.html">Residential services</a></div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Air Conditioner Installation</a></li>
+                                            <li><a href="#">Appliance Installation</a></li>
+                                            <li><a href="#">CCTV & Alarm Installation</a></li>
+                                            <li><a href="#">Digital Antenna & TV Installation</a></li>
+                                            <li><a href="#">Electrical Safety Inspection</a></li>
+                                            <li><a href="#">Energy Assessment & Management</a></li>
+                                            <li><a href="#">Smart Home Installation</a></li>
+                                            <li><a href="#">Lighting, Fans and PowerPoints</a></li>
+                                            <li><a href="#">Smoke Alarm Installation</a></li>
+                                            <li><a href="#">Switchboard Health Check</a></li>
+
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title">Why Choose Us?</div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Trusted since 2015, we provide high <br>
+                                                    -quality workmanship,competitive <br>
+                                                    pricing, and outstanding customer <br>
+                                                    service.</a></li>
+
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="emergency_electrician.html">Emergency electrician</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="areas_we_service.html">Areas we service</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="account.html">Account</a>
+                    </li>
+
+                    <!-- CART -->
+                    <li class="nav-item position-relative">
+                        <a class="nav-link text-white" href="checkout.html">
+                            Cart
+                            <span
+                                class="position-absolute top-0 start-40 translate-middle badge rounded-pill bg-danger">
+                                1
+                            </span>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--9.3 LIGHTING BOOKING-->
+    <section class="lighting-booking">
+        <div class="container my-4">
+
+            <!-- Title -->
+            <h3 class="mb-3">Lighting Installation</h3>
+
+            <!-- Service Card -->
+            <div class="service-card9 mb-4">
+                <div class="row align-items-center">
+
+                    <!-- Image -->
+                    <div class="col-md-2 text-center mb-3 mb-md-0">
+                        <img src="Images/lighting-1.png" class="img-fluid rounded" alt="">
+                    </div>
+
+                    <!-- Content -->
+                    <div class="col-md-6">
+                        <h5 class="fw-bold">Bulb/tubelight holder installation</h5>
+                        <p class="mb-1">⭐ 4.87 (30K reviews)</p>
+                        <p class="mb-1 fw-semibold">₹109</p>
+                        <p class="mb-1">⏱ 20 mins</p>
+                        <small class="text-muted">₹20 off 2nd item onwards</small>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="col-md-4 text-md-end mt-3 mt-md-0">
+                        <a href="checkout.html"><button class="btn btn-orange mb-2 w-100 w-md-auto">Add to cart</button></a>
+                        <button class="btn btn-orange w-100 w-md-auto">Call (+91)1234567890</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Bottom Section -->
+            <div class="row g-4 mt-4">
+
+                <!-- Our Process -->
+                <div class="col-lg-6">
+                    <div class="process-box">
+                        <h4 class="mb-4">Our Process</h4>
+
+                        <div class="d-flex mb-3">
+                            <div class="step-circle">1</div>
+                            <div>
+                                <strong>Inspection</strong>
+                                <p class="mb-0">We will check the space where you want to install the holder</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-3">
+                            <div class="step-circle">2</div>
+                            <div>
+                                <strong>Installation</strong>
+                                <p class="mb-0">We will install the holder with care</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex mb-3">
+                            <div class="step-circle">3</div>
+                            <div>
+                                <strong>Cleanup</strong>
+                                <p class="mb-0">We will clean the area once work is done</p>
+                            </div>
+                        </div>
+
+                        <div class="d-flex">
+                            <div class="step-circle">4</div>
+                            <div>
+                                <strong>Warranty activation</strong>
+                                <p class="mb-0">30-day warranty after installation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Top Technicians (TEXT + IMAGE SAME ROW) -->
+                <div class="col-lg-6">
+                    <div class="process-box">
+                        <h4 class="mb-4">Top technicians</h4>
+
+                        <div class="row align-items-start">
+
+                            <!-- Text -->
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2">✔ Background verified</li>
+                                    <li class="mb-2">✔ Trained across all major brands</li>
+                                    <li>✔ Certified under Skill India programme</li>
+                                </ul>
+                            </div>
+
+                            <!-- Image -->
+                            <div class="col-md-6 text-center">
+                                <img src="Images/top-1.jpg" class="img-fluid rounded" alt="Technician">
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!--9.4 FAQ SECTION-->
+    <section class="faq-section">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10 col-12 text-center">
+                    <h2 class="faq-title">Frequently Asked Questions</h2>
+                    <p class="faq-subtitle">Everything you need to know about our services.</p>
+                </div>
+            </div>
+
+            <!-- Accordion -->
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-md-10 col-12">
+                    <div class="accordion" id="faqAccordion">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq1">
+                                    Did you charge call-out fee?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    No! We offer a $0 callout fee During Business Hours, so you only pay for the
+                                    work we
+                                    do—no hidden costs or surprises.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq2">
+                                    Do you offer emergency electrical services?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes. We provide 24/7 emergency electrical repairs, ensuring you get fast and
+                                    reliable service when you need it most.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq3">
+                                    Do you work with business and commercial properties?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! We provide comprehensive commercial electrical services, including office
+                                    fit-outs, lighting upgrades, and compliance testing.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq4">
+                                    Are you licensed and insured?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes! Voltaic Electrical is fully licensed and insured, ensuring all work meets
+                                    Australian safety standards.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!--9.5 TESTIMONIAL-->
+    <section class="booking-testimonial py-5">
+        <div class="container">
+
+            <!-- Heading -->
+            <div class="text-center mb-5">
+                <h2>What Our Happy Customers Are Saying</h2>
+            </div>
+
+            <!-- Testimonials -->
+            <div class="row g-4">
+
+                <!-- Card 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+
+                        <p class="testimonial-text">
+                            Had my private power pole replaced, they did an exceptional job. Competitive pricing, was
+                            well below the other quotes I got for the job, Great service!
+                        </p>
+
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="avatar"><img src="Images/avatar-1.png" width="45px" height="45px"
+                                    style="object-fit: cover;"></div>
+                            <div>
+                                <strong>Stephen Watts</strong><br>
+                                <small>Private Power Pole Installation</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+
+                        <p class="testimonial-text">
+                            Connor was very diligent in troubleshooting our outdoor low voltage lighting.No problem now,
+                            all resolved by Connor, he's a good troubleshooter.
+                        </p>
+
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="avatar"><img src="Images/avatar-2.png" width="45px" height="45px"
+                                    style="object-fit: cover;"></div>
+                            <div>
+                                <strong>Dean McKenzie</strong><br>
+                                <small>Outdoor Lighting</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+
+                        <p class="testimonial-text">
+                            Connor and the team done an exceptional job at our property on a number of electrical tasks
+                            including the installation of downlights and ceiling fans. 
+                        </p>
+
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="avatar"><img src="Images/avatar-3.png" width="45px" height="45px"
+                                    style="object-fit: cover;"></div>
+                            <div>
+                                <strong>Daniel Pollifrone</strong><br>
+                                <small>Lighting & Ceiling Fans</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="testimonial-card">
+                        <div class="stars mb-2">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+
+                        <p class="testimonial-text">
+                            Had my power short out, called after hours, they came out within the hour and had my power
+                            back up in no time! Reasonable pricing and knowledgeable tradesman. Great job.
+                        </p>
+
+                        <div class="d-flex align-items-center gap-3">
+                            <div class="avatar"><img src="Images/avatar-4.png" width="45px" height="45px"
+                                    style="object-fit: cover;"></div>
+                            <div>
+                                <strong>Dean Orchard</strong><br>
+                                <small>Emergency Call-Out</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--9.6 Footer-->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Logo & Description -->
+                <div class="col-lg-4 col-md-6">
+                    <img src="Images/Logo.png" alt="Electric Dreams" class="mb-3">
+                    <p>
+                        Voltaic Electrical provides expert residential, <br>
+                        commercial, and emergency electrical <br>
+                        services across Perth.
+                    </p>
+
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-google"></i></a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Lighting</a></li>
+                        <li class="mb-2"><a href="#">Private Power Poles</a></li>
+                        <li class="mb-2"><a href="#">Smoke Alarms</a></li>
+                        <li class="mb-2"><a href="#">EV Chargers</a></li>
+                        <li class="mb-2"><a href="#">Air Conditioning</a></li>
+                        <li class="mb-2"><a href="#">Thermographic Imaging</a></li>
+                        <li class="mb-2"><a href="#">View All</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div class="col-lg-2 col-md-6">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">About</a></li>
+                        <li class="mb-2"><a href="#">Service Areas</a></li>
+                        <li class="mb-2"><a href="#">Contact</a></li>
+                        <li class="mb-2"><a href="#">Reviews</a></li>
+                        <li class="mb-2"><a href="#">Resources</a></li>
+                        <li class="mb-2"><a href="#">Sitemap</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get in Touch -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Get in Touch</h5>
+                    <p><i class="bi bi-geo-alt me-2 mb-2"></i>Location, Chennai</p>
+                    <p><i class="bi bi-telephone me-2 mb-2"></i>(+91) 1234567890</p>
+                    <p><i class="bi bi-envelope me-2 mb-2"></i>support@electricdreams.com</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

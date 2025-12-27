@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Emergency_Electrician Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        /* LEFT CARD */
+        .summary-card {
+            background: #d86535;
+            color: #fff;
+            border-radius: 16px;
+            padding: 20px;
+            height: 100%;
+        }
+
+        .service-box1 {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 15px;
+        }
+
+        .service-box img {
+            width: 42px;
+            height: 42px;
+            background: #fff;
+            border-radius: 8px;
+            padding: 6px;
+        }
+
+        .summary-title {
+            font-size: 14px;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .summary-small {
+            font-size: 12px;
+            opacity: 0.9;
+        }
+
+        .summary-line {
+            display: flex;
+            justify-content: space-between;
+            font-size: 13px;
+            margin: 6px 0;
+        }
+
+        .summary-total {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .summary-footer {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 18px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .date-input {
+            background: transparent;
+            border: 1px solid #fff;
+            color: #fff;
+            border-radius: 8px;
+            padding: 6px 10px;
+            font-size: 13px;
+            margin-top: 10px;
+            width: 100%;
+        }
+
+        /* RIGHT CARD */
+        .checkout-card {
+            border: 1px solid #cfcfcf;
+            border-radius: 16px;
+            padding: 25px;
+        }
+
+        .checkout-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .form-control {
+            font-size: 13px;
+            border-radius: 6px;
+        }
+
+        .payment-btn {
+            border: 1px solid #cfcfcf;
+            background: #fff;
+            border-radius: 8px;
+            font-size: 13px;
+            padding: 8px;
+        }
+
+        .pay-now {
+            background: #e46b2f;
+            border: none;
+            border-radius: 20px;
+            padding: 10px 40px;
+            color: #fff;
+            font-size: 14px;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .summary-card {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!--10.1 ================= TOP BAR ================= -->
+    <div class="container-fluid top-bar py-2">
+        <div class="d-flex justify-content-between align-items-center">
+
+            <!-- LOGO LEFT -->
+            <a href="home.html" class="d-flex align-items-center gap-2 text-decoration-none">
+                <img src="Images/Logo-1.png" alt="Electric Dreams Logo" class="top-logo" width="102px" height="67px">
+            </a>
+
+            <!-- BUTTONS RIGHT -->
+            <div class="d-flex gap-3">
+                <button class="btn top-btn call-btn">Call (+91) 1234567890</button>
+                <button class="btn top-btn book-btn">Book Now</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!--10.2 ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-orange">
+        <div class="container-fluid">
+
+            <!-- TOGGLER -->
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#mainNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- MENU -->
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                <!-- SEARCH BAR -->
+                <form class="search-box me-lg-4 my-3 my-lg-0">
+                    <div class="search-wrapper">
+                        <span class="search-icon">🔍</span>
+                        <input type="search" class="form-control rounded-pill" placeholder="Search electricians">
+                    </div>
+                </form>
+
+                <!-- NAV LINKS -->
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="home.html">Home</a>
+                    </li>
+
+                    <!-- SERVICES MEGA MENU -->
+                    <li class="nav-item dropdown mega-dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">
+                            Services
+                        </a>
+
+                        <div class="dropdown-menu mega-menu">
+                            <div class="container-fluid">
+                                <div class="row">
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title"><a href="commercial_services.html">Commercial Services</a></div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Commercial Lighting Installation</a></li>
+                                            <li><a href="#">Commercial Electrician</a></li>
+                                            <li><a href="#">Commercial Lighting</a></li>
+                                            <li><a href="#">Commercial Switchboard</a></li>
+                                            <li><a href="#">Electrical Testing & Tagging</a></li>
+                                            <li><a href="#">Electrical Maintenance</a></li>
+                                            <li><a href="#">Electrical Safety Inspection</a></li>
+                                            <li><a href="#">Emergency & Outdoor Security Lighting</a></li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title"><a href="residential_services.html">Residential services</a></div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Air Conditioner Installation</a></li>
+                                            <li><a href="#">Appliance Installation</a></li>
+                                            <li><a href="#">CCTV & Alarm Installation</a></li>
+                                            <li><a href="#">Digital Antenna & TV Installation</a></li>
+                                            <li><a href="#">Electrical Safety Inspection</a></li>
+                                            <li><a href="#">Energy Assessment & Management</a></li>
+                                            <li><a href="#">Smart Home Installation</a></li>
+                                            <li><a href="#">Lighting, Fans and PowerPoints</a></li>
+                                            <li><a href="#">Smoke Alarm Installation</a></li>
+                                            <li><a href="#">Switchboard Health Check</a></li>
+
+                                        </ul>
+                                    </div>
+
+                                    <div class="col-md-4 mb-4">
+                                        <div class="mega-title">Why Choose Us?</div>
+                                        <ul class="list-unstyled">
+                                            <li><a href="#">Trusted since 2015, we provide high <br>
+                                                    -quality workmanship,competitive <br>
+                                                    pricing, and outstanding customer <br>
+                                                    service.</a></li>
+
+                                        </ul>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="emergency_electrician.html">Emergency electrician</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="contact.html">Contact</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="areas_we_service.html">Areas we service</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="account.html">Account</a>
+                    </li>
+
+                    <!-- CART -->
+                    <li class="nav-item position-relative">
+                        <a class="nav-link text-white" href="#">
+                            Cart
+                            <span
+                                class="position-absolute top-0 start-40 translate-middle badge rounded-pill bg-danger">
+                                1
+                            </span>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!--10.3 CHECKOUT SECTION-->
+    <section class="checkout-section">
+        <div class="container py-5">
+            <div class="row g-4 align-items-stretch">
+
+                <!-- LEFT -->
+                <div class="col-lg-4 col-md-5">
+                    <div class="summary-card">
+
+                        <div class="service-box1">
+                            <img src="Images/lighting-1.png">
+                            <div>
+                                <div class="summary-title">Bulb/tubelight holder installation</div>
+                                <div class="summary-small">Light quantity : 1</div>
+                                <div class="summary-small">Amount : ₹100</div>
+                            </div>
+                        </div>
+
+                        <hr style="border-color:white">
+
+                        <div class="summary-line">
+                            <span>Item total</span>
+                            <span>₹109</span>
+                        </div>
+                        <div class="summary-line">
+                            <span>Visitation fees</span>
+                            <span>₹60</span>
+                        </div>
+                        <div class="summary-line">
+                            <span>Taxes and fees</span>
+                            <span>₹19</span>
+                        </div>
+
+                        <hr style="border-color:white">
+
+                        <div class="summary-line summary-total">
+                            <span>Total Amount</span>
+                            <span>₹188</span>
+                        </div>
+
+                        <hr style="border-color:white">
+
+                        <div class="summary-footer">
+                            <span>Delete</span>
+                            <span>Proceed</span>
+                        </div>
+
+                        <input type="date" class="date-input">
+                    </div>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="col-lg-8 col-md-7">
+                    <div class="checkout-card">
+
+                        <div class="checkout-title">Checkout</div>
+
+                        <div class="section-title">Customer details</div>
+
+                        <div class="row g-2 mb-3">
+                            <div class="col-md-6">
+                                <input class="form-control" placeholder="First Name">
+                            </div>
+                            <div class="col-md-6">
+                                <input class="form-control" placeholder="Last name">
+                            </div>
+                            <div class="col-md-6">
+                                <input class="form-control" placeholder="Email id">
+                            </div>
+                            <div class="col-md-6">
+                                <input class="form-control" placeholder="Phone number">
+                            </div>
+                            <div class="col-12">
+                                <input class="form-control" placeholder="Address">
+                            </div>
+                        </div>
+
+                        <div class="section-title">Payment Details</div>
+
+                        <div class="d-grid gap-2">
+                            <button class="payment-btn">Pay with UPI <img src="Images/card-1.png" height="20px" width="40px"></button>
+                            <button class="payment-btn">Pay with NET <img src="Images/card-2.png" height="20px" width="40px"></button>
+                            <button class="payment-btn">Pay with Card VISA <img src="Images/card-3.png" height="20px" width="40px"></button>
+                        </div>
+
+                        <div class="text-center">
+                            <a href="success.html"><button class="pay-now">Pay Now</button></a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!--10.4 Footer-->
+    <footer class="footer py-5">
+        <div class="container">
+            <div class="row gy-4">
+
+                <!-- Logo & Description -->
+                <div class="col-lg-4 col-md-6">
+                    <img src="Images/Logo.png" alt="Electric Dreams" class="mb-3">
+                    <p>
+                        Voltaic Electrical provides expert residential, <br>
+                        commercial, and emergency electrical <br>
+                        services across Perth.
+                    </p>
+
+                    <div class="social-icons mt-3">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-google"></i></a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">Lighting</a></li>
+                        <li class="mb-2"><a href="#">Private Power Poles</a></li>
+                        <li class="mb-2"><a href="#">Smoke Alarms</a></li>
+                        <li class="mb-2"><a href="#">EV Chargers</a></li>
+                        <li class="mb-2"><a href="#">Air Conditioning</a></li>
+                        <li class="mb-2"><a href="#">Thermographic Imaging</a></li>
+                        <li class="mb-2"><a href="#">View All</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div class="col-lg-2 col-md-6">
+                    <h5>Company</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#">About</a></li>
+                        <li class="mb-2"><a href="#">Service Areas</a></li>
+                        <li class="mb-2"><a href="#">Contact</a></li>
+                        <li class="mb-2"><a href="#">Reviews</a></li>
+                        <li class="mb-2"><a href="#">Resources</a></li>
+                        <li class="mb-2"><a href="#">Sitemap</a></li>
+                    </ul>
+                </div>
+
+                <!-- Get in Touch -->
+                <div class="col-lg-3 col-md-6">
+                    <h5>Get in Touch</h5>
+                    <p><i class="bi bi-geo-alt me-2 mb-2"></i>Location, Chennai</p>
+                    <p><i class="bi bi-telephone me-2 mb-2"></i>(+91) 1234567890</p>
+                    <p><i class="bi bi-envelope me-2 mb-2"></i>support@electricdreams.com</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
